@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Khant Htoo San</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav">
+  <span class="nav__logo">Khant Htoo San</span>
+  <nav class="nav__links">
+    <a href="#about">about</a>
+    <a href="#work">work</a>
+    <a href="#stack">stack</a>
+    <a href="#journey">journey</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="nav__toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero__content">
+        <p class="hero__eyebrow">// software, web and game developer</p>
+
+```
+    <h1 class="hero__title">
+        I build things<br>
+        that <span class="hero__accent">work</span>,<br>
+        learn, and improve.
+    </h1> 
+
+    <p class="hero__sub">
+        I am a student developer interested in programming, web development,
+        user interfaces, game development, and practical software systems.
+        I enjoy turning ideas into working projects and improving them
+        through feedback and practice.
+    </p>
+
+    <div class="hero__cta">
+        <a href="#about" class="btn btn--primary">About me</a>
+        <a href="#work" class="btn btn--ghost">View projects</a>
+        <a href="#journey" class="btn btn--ghost">My journey</a>
+    </div>
+</div>
+
+<div class="hero__photo">
+    <img src="Khant Htoo San (2).png" alt="Khant Htoo San">
+</div>
+
+<div class="hero__terminal" id="terminal">
+    <div class="terminal__bar">
+        <span class="dot dot--r"></span>
+        <span class="dot dot--y"></span>
+        <span class="dot dot--g"></span>
+        <span class="terminal__title">profile.sh</span>
+    </div>
+
+    <pre class="terminal__body" id="terminalBody"></pre>
+</div>
+```
+
+</section>
+
+  <section id="about" class="about">
+    <h2 class="section__heading"><span class="section__num">00</span> about me</h2>
+
+    <!-- PERSONAL DETAILS: Replace the bracketed parts with your own information. -->
+    <p>
+      Hi, I’m <strong>Khant Htoo San</strong>. I am a student who is developing
+      my skills in software development and game development.
+      My current interests include programming, web development, game development, and building useful applications.
+    </p>
+
+    <p>
+      I enjoy learning by creating projects rather than only studying theory.
+      Through coursework and personal practice, I am learning how to plan
+      software, communicate ideas, solve problems, test my work, and improve
+      projects based on feedback.
+    </p>
+
+    <p>
+      I learn code from Youtube to improve my programming skills. 
+      I am also interested in learning new technologies and frameworks to enhance my development capabilities.  
+    </p>
+
+    <div class="about__facts">
+      <div class="fact">
+        <span class="fact__label">currently</span>
+        <strong>1st year student/ Info Myanmae College</strong>
+      </div>
+      <div class="fact">
+        <span class="fact__label">location</span>
+        <strong>Currently live in Yangon, Myanmar</strong>
+      </div>
+      <div class="fact">
+        <span class="fact__label">focus</span>
+        <strong>Programming · Web · Game Development</strong>
+      </div>
+      <div class="fact">
+        <span class="fact__label">goal</span>
+        <strong>To become a successful game developer</strong>
+      </div>
+    </div>
+
+    <h3 class="subheading">What I am developing</h3>
+    <ul class="about__list">
+      <li>Learning new Programming languages and problem-solving skills</li>
+      <li>Responsive and user-friendly web interfaces</li>
+      <li>Java GUI development and event-driven programming</li>
+      <li>Trying to learn game development principles and tools</li>
+      <li>Software documentation, diagrams, testing, and presentation</li>
+    </ul>
+  </section>
+
+  <section id="work" class="work">
+    <h2 class="section__heading"><span class="section__num">01</span> selected work</h2>
+
+    <div class="work__intro">
+      <p>
+        A few projects that represent my learning and practical development.
+        Replace the example descriptions and links below with your real
+        project information.
+      </p>
+    </div>
+
+    <div class="work__grid">
+      <article class="card">
+        <span class="card__tag">web development</span>
+        <h3>Printing Website</h3>
+        <p>
+          A printing-focused website concept featuring products, services,
+          company information, and a responsive user interface.
+        </p>
+        <div class="card__meta">
+          <span>HTML · CSS · JavaScript</span>  
+          <a href="#" class="card__link placeholder-link">add link →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="card__tag">java application</span>
+        <h3>Student Enrollment System</h3>
+        <p>
+          A Java Swing application for managing student and enrollment
+          information, with GUI screens, event-driven actions, search,
+          sorting, and data handling.
+        </p>
+        <div class="card__meta">
+          <span>Java · Swing · OOP</span>
+          <a href="#" class="card__link placeholder-link">add link →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="card__tag">database</span>
+        <h3>Database Project</h3>
+        <p>
+          A database project focused on structured data, relationships,
+          queries, forms, and reliable information management.
+        </p>
+        <div class="card__meta">
+          <span>Database · SQL · Design</span>
+          <a href="#" class="card__link placeholder-link">add link →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="stack" class="stack">
+    <h2 class="section__heading"><span class="section__num">02</span> skills & tools</h2>
+
+    <p class="section__description">
+      These are the technologies and professional skills I am learning or
+      using in my projects. Keep only the skills you can confidently explain.
+    </p>
+
+    <div class="stack__groups">
+      <div class="stack__group">
+        <h3>Programming</h3>
+        <ul class="stack__list">
+          <li>Java</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+        </ul>
+      </div>
+
+      <div class="stack__group">
+        <h3>Web</h3>
+        <ul class="stack__list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+
+      <div class="stack__group">
+        <h3>Development</h3>
+        <ul class="stack__list">
+          <li>Java Swing</li>
+          <li>Event-driven Programming</li>
+          <li>OOP</li>
+          <li>Git / GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="journey">
+    <h2 class="section__heading"><span class="section__num">03</span> learning journey</h2>
+
+    <div class="timeline">
+      <article class="timeline__item">
+        <span class="timeline__date">01</span>
+        <div>
+          <h3>Vocational</h3>
+          <p>I attend vocational at Info Myanmar to start my journey. I built a foundation in programming, web development and software concepts.</p>
+        </div>
+      </article>
+
+      <article class="timeline__item">
+        <span class="timeline__date">02</span>
+        <div>
+          <h3>Projects</h3>
+          <p>Applying classroom knowledge to practical projects such as websites, Java applications, and database systems.</p>
+        </div>  
+      </article>
+
+      <article class="timeline__item">
+        <span class="timeline__date">03</span>
+        <div>
+          <h3>Currently</h3>
+          <p>Learning how communication, planning, ethics, teamwork, documentation, feedback, and deadlines affect software work.</p>
+        </div>
+      </article>
+
+      <article class="timeline__item">
+        <span class="timeline__date">04</span>
+        <div>
+          <h3>Next step</h3>
+          <p>In coming years, I will focus on gaining more hands-on experience through internships and personal projects, while also exploring advanced topics in software development.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section__heading"><span class="section__num">04</span> let's connect</h2>
+    <p class="contact__text">
+      If you want to discuss a project, collaboration, or my learning journey,
+      you can contact me here.
+    </p>
+
+    <!-- Replace these placeholder links with your own accounts. -->
+    <div class="contact__links">
+      <a href="mailto:kkhanthtoo1999@gmail.com" class="btn btn--primary btn--lg">Email me</a>
+      <a href="https://github.com/Takushirou3118" target="_blank" class="btn btn--ghost btn--lg">GitHub</a>
+      <a href="https://www.linkedin.com/in/khant-htoo-san-227697428/" target="_blank" class="btn btn--ghost btn--lg">LinkedIn</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>built with html / css / js — designed and developed by Khant Htoo San</span>
+  <span>© <span id="year"></span> Khant Htoo San</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
